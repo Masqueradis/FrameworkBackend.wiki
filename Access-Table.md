@@ -19,5 +19,5 @@ Managing products | - | - | C, U | Full
 Deleting Products | - | - | - | D
 Managing Users | - | - | - | Full
 Product Reviews | - | C, R, U(Own), D(Own) | C, R, U(Own), D(Own) | C, R, U(Own), D
-Viewing Reports (sales, statistic) | - | - | R | R
+Viewing Reports (sales, statistic) | - | - | C, R | C, R
 
