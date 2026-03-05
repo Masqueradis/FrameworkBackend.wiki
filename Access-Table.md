@@ -1,6 +1,6 @@
 
 # Access Table
-  | Unauthenticated user | User | Trader | Admin
+  | Unauthenticated user | User | Seller | Admin
 -- | -- | -- | -- | --
 View Product Catalog | R | R | R | R
 View Product Details | R | R | R | R
